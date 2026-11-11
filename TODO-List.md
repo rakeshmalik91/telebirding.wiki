@@ -1,4 +1,4 @@
-##s 2026.11.11
+### 2026.11.11
 - to resize preview image based on height & width. For ipad fullscreen preview is too large, eating space for details
 
 ### 2026.10.26
